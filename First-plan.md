@@ -9,7 +9,7 @@ Project Idea:
 Tech stack:
 - Node/JS
 - React
-- DB 
+- DB
 - Jest (testing)
 
 Interactivity?:
