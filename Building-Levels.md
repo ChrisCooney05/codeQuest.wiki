@@ -20,6 +20,7 @@ Every Level Must Have:
 * a line of 1's at the very bottom to represent the floor (can have gaps as a hole that the player must avoid)
 * a line of 4's along the left side above the floor to represent the left wall
 * a line of 5's along the right side above the floor to represent the right wall
+* a single 6 to signify the location of the winning tile
 
 Note:
 * having left/right walls sounds pointless but it actually helps with collision detection
