@@ -1,5 +1,3 @@
-Grid Size: 55x55px
-
 Game Rows: 13
 
 Game Columns: 14
